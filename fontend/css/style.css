@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #111318;
+    color: #F2EBDD;
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: #1C2029;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #D5B66A;
+}
+header h1 {
+    color: #D5B66A;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+header p {
+    color: #F2EBDD;
+    margin-bottom: 20px;
+}
+header {
+    position: relative;
+}
+.logo {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    width: 280px;
+    height: auto;
+    object-fit: contain;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+nav a {
+    color: #F2EBDD;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #D5B66A;
+}
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+section {
+    background-color: #1C2029;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #292F3D;
+    border-radius: 10px;
+}
+section h2 {
+    color: #D5B66A;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+section a {
+    color: #39D98A;
+    text-decoration: none;
+    font-weight: bold;
+}
+section a:hover {
+    color: #D5B66A;
+}
+#inicio {
+    text-align: center;
+}
+#inicio img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+    margin: 20px 0;
+    border: 1px solid #D5B66A;
+}
+#categorias ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    margin-top: 20px;
+}
+#categorias li {
+    background-color: #292F3D;
+    color: #D5B66A;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: 1px solid #D5B66A;
+}
+#como-comprar ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+#listarProdutos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+.card-produto {
+    background-color: #111318;
+    border: 1px solid #292F3D;
+    border-radius: 10px;
+    padding: 15px;
+    transition: 0.3s;
+}
+.card-produto:hover {
+    border-color: #D5B66A;
+    transform: translateY(-5px);
+}
+.card-produto img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #292F3D;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.card-produto h3 {
+    color: #D5B66A;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+.card-produto p {
+    color: #F2EBDD;
+    margin-bottom: 8px;
+}
+.card-produto p:nth-of-type(3) {
+    color: #39D98A;
+    font-weight: bold;
+    font-size: 18px;
+}
+.card-produto p:last-child {
+    color: #A78BFA;
+}
+footer {
+    background-color: #1C2029;
+    border-top: 2px solid #D5B66A;
+    padding: 25px;
+    text-align: center;
+}
+footer p {
+    margin-bottom: 10px;
+}
+footer a {
+    color: #D5B66A;
+    text-decoration: none;
+}
+button {
+    background-color: #D5B66A;
+    color: #111318;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #39D98A;
+}
+input, select, textarea {
+    background-color: #111318;
+    color: #F2EBDD;
+    border: 1px solid #424957;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #D5B66A;
+}
+label {
+    color: #F2EBDD;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    display: block;
+    overflow-x: auto;
+}
+th, td {
+    padding: 13px;
+    text-align: left;
+    border: 1px solid #424957;
+}
+th {
+    background-color: #292F3D;
+    color: #D5B66A;
+}
+td {
+    background-color: #111318;
+}
+td button {
+    margin: 3px;
+}
+dialog {
+    background-color: #1C2029;
+    color: #F2EBDD;
+    border: 2px solid #D5B66A;
+    border-radius: 10px;
+    padding: 25px;
+    width: 90%;
+    max-width: 550px;
+    margin: auto;
+}
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+dialog h2 {
+    color: #D5B66A;
+    margin-bottom: 20px;
+}
+dialog form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+dialog textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+dialog input[type="radio"],
+dialog input[type="checkbox"] {
+    accent-color: #D5B66A;
+}
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+#btnCancelar {
+    background-color: #424957;
+    color: #F2EBDD;
+}
+#btnCancelar:hover {
+    background-color: #A78BFA;
+}
