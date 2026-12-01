@@ -6,7 +6,7 @@ A GeekStore é uma loja virtual voltada ao universo geek, oferecendo produtos co
 
 ## Integrantes
 - Geovanna Martins Bertuol
--Renan Pavan Fazullo
+- Renan Pavan Fazullo
 
 ## Capturas de Tela do Site
 ![site](documentacao/site1.png)
